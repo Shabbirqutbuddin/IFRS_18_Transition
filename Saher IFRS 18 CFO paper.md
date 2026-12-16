@@ -25,7 +25,7 @@
 | 7 | Keep Adjusted profit after tax, audited | Once facts confirmed | Approve / Change / Discuss |
 | 8 | Do not adopt early | Yes | Approve / Change / Discuss |
 
-*Key: [F] fact, [J] our judgement, [A] assumption to confirm. Numbers in brackets are IFRS 18 paragraphs unless stated. Amounts are Rs million. WPPF is the Workers' Profit Participation Fund, WWF the Workers' Welfare Fund, D&A depreciation and amortisation.*
+*Key: [F] fact, [J] our judgement, [A] assumption to confirm. Numbers in brackets are IFRS 18 paragraphs unless stated. Amounts are Rs million. WPPF is the Workers' Profit Participation Fund, WWF the Workers' Welfare Fund, D&A depreciation, amortisation and IAS 36 impairment (impairment is nil for 2026).*
 
 ## Why the IASB issued it, and when it applies
 
@@ -75,6 +75,8 @@ All MPMs go in one audited note (122). It explains each measure's purpose and ca
 - Describe the types of expense inside each function line (82) [F].
 - Give one note splitting depreciation, amortisation, employee benefits, impairments and inventory write-downs by line (83) [F].
 
+On the balance sheet, goodwill needs its own line (103(d)) [F]. Whether Saher has any: data needed.
+
 ### 5. Related changes to IAS 7
 
 The indirect cash flow statement starts from operating profit (IAS 7.18(b)). Saher loses today's choice on interest and dividends: interest paid is financing, interest and dividends received are investing (IAS 7.34A), and dividends paid are financing (IAS 7.33A) [F].
@@ -96,7 +98,7 @@ The IASB [proposed](https://www.drsc.de/en/news/iasb-proposes-amendments-to-ifrs
 
 **Expenses by function (decision 5).** The layout must give the most useful summary (78, B80) [F]. Function matches today's reporting and keeps gross profit visible [J].
 
-**EBITDA (decision 6).** Operating profit before depreciation, amortisation and IAS 36 impairments is a listed subtotal, so it is not an MPM (118(b)) [F]. The IASB avoided the name EBITDA because operating profit leaves out investing income (BC365) [F]. Saher has 255 of it, so we should drop the name [J]. Inventory write-downs of 45 are not added back: they are not IAS 36 impairments (83(a)(iv), 83(a)(v)) [F].
+**EBITDA (decision 6).** Operating profit before depreciation, amortisation and IAS 36 impairments is a listed subtotal, so it is not an MPM (118(b)) [F]. The IASB avoided the name EBITDA because operating profit leaves out investing income (BC365) [F]. Saher has 255 of it, so we should drop the name [J]. Inventory write-downs of 45 are not added back: they are not IAS 36 impairments (83(a)(iv), 83(a)(v)) [F]. Because we brief investors after publishing accounts, earlier briefings can also count (B121) [F]. So we should use EBITDA only for periods to 30 June 2027, stop at the September 2027 briefing, and file that decision as evidence (B122) [J].
 
 **Adjusted profit after tax (decision 7).** A published subtotal is presumed to be an MPM (119, B124) [F]. We see no grounds to rebut that [J]. This assumes the briefings are written [A].
 
@@ -208,17 +210,18 @@ Dividends paid of 300 are already in financing. The starting figure changes from
 
 ## Transition plan
 
-The urgent steps are the lender and the closed September 2026 quarter. Dates before September 2027 are our proposals [J]. Names for the unassigned owners: data needed.
+The urgent steps are the lender and the closed September 2026 quarter. Dates are our proposals [J]. A is the Transition Lead, B the Ledger Accountant and C the Reporting Accountant.
 
 |  | Action | By | Owner | Paragraph |
 | --- | --- | --- | --- | --- |
 | 1 | Approve the positions; write to the lender | 31 December 2026 | CFO | 118(b) |
-| 2 | Obtain the missing facts; agree positions, including WPPF, with the auditor | 31 January 2027 | To be named | B33, 83 |
-| 3 | Open separate ledger accounts for investment income, lease interest, exchange differences, WPPF and WWF | 28 February 2027 | To be named | 47, 83 |
-| 4 | Restate the September and December 2026 and March 2027 quarters | 31 May 2027 | To be named | C5 |
-| 5 | Disclose the expected effect in the June 2027 accounts | With those accounts | To be named | IAS 8.30 |
+| 2 | Obtain the missing facts; agree positions, including WPPF, with the auditor | 31 January 2027 | A | B33, 83 |
+| 3 | Open separate ledger accounts for investment income, lease interest, exchange differences, WPPF and WWF | 28 February 2027 | B | 47, 83 |
+| 4 | Restate the September and December 2026 and March 2027 quarters | 31 May 2027 | C | C5 |
+| 5 | Disclose the expected effect in the June 2027 accounts | 28 July 2027 | C | IAS 8.30 |
 | 6 | Trial-run the full IFRS 18 accounts and MPM note; brief the board, then investors | 15 September 2027 | CFO | 123, C3 |
-| 7 | Publish the first IFRS 18 quarterly report | September 2027 quarter | CFO | C4, C5 |
+| 7 | Publish the first IFRS 18 quarterly report | 28 October 2027 | CFO | C4, C5 |
+| 8 | Publish the first IFRS 18 annual accounts | 28 July 2028 | CFO | C1, C3 |
 
 The main risk is the covenant. If the lender has not replied by 28 February 2027, take it to the board [J].
 
